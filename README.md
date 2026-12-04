@@ -22,7 +22,7 @@ I bridge **engineering rigor, business KPIs, and production AI systems**. My bac
 ---
 
 ### 📂 Featured Public Project
-- **[job-hunter](https://github.com/EduardoBeltrao/job-hunter)** — Multi-agent local job-search, ATS resume tailoring (PDF generation), and human-in-the-loop Playwright application assistant built with Python, FastAPI, SQLite, and hybrid scoring.
+- **[job-hunter](https://github.com/leduardobeltrao/job-hunter)** — Multi-agent local job-search, ATS resume tailoring (PDF generation), and human-in-the-loop Playwright application assistant built with Python, FastAPI, SQLite, and hybrid scoring.
 
 ---
 
