@@ -14,10 +14,18 @@ I bridge **engineering rigor, business KPIs, and production AI systems**. My bac
 
 ---
 
+### 📊 Selected Impact
+- **Multi-Agent AI in Production:** Led the build and operation of **13 production AI agents** across 8 workstreams — **2x weekly follow-up cadence** (~200 to 417–493 contacts/week), **+20% monthly deal inflow** (472 to 566/month), and **1,600 listings prioritized in 48h**.
+- **Document & Vision Automation:** OCR + Generative AI document pipeline running at **US$ 0.016/process** (saving up to 8h/month per asset) and a computer-vision agent for architectural floor plans (5% median error across 128 plans).
+- **Data, Financial & Governance:** Executive dashboards tracking **979 commercial opportunities**, 94-month cash-flow audits across **27 developments**, and an automated **security/LGPD audit across 1,000 repositories**.
+- **Industrial Process Engineering (P&G):** **+15% reverse osmosis efficiency** through a Lean Six Sigma Green Belt project and Power BI digitization of manual plant controls.
+
+---
+
 ### 🛠️ Core Stack
-- **AI & Automation:** Python, Multi-Agent Systems, LLMs, EVALs & Guardrails, OCR, Computer Vision, FastAPI, Playwright, REST/GraphQL APIs, GitHub Actions
-- **Data & Cloud:** SQL, PostgreSQL, PostGIS, Power BI, AWS (Athena, EKS), Supabase, Docker
-- **Engineering & Management:** Chemical Engineering, Process Optimization, Lean Six Sigma Green Belt, ISO 9001/14001/45001 (SGI), PMO
+- **AI & Automation:** Python, Multi-Agent Systems, LLMs, RAG, EVALs & Guardrails, OCR, Computer Vision, FastAPI, Playwright, REST/GraphQL APIs, GitHub Actions
+- **Data & Cloud:** SQL, PostgreSQL, PostGIS, Power BI (DAX / Power Query), AWS (Athena, EKS), Supabase, Docker
+- **Engineering & Governance:** Chemical Engineering, Process Optimization, Lean Six Sigma Green Belt, ISO 9001/14001/45001 (SGI), AI Governance / LGPD, PMO
 
 ---
 
@@ -28,4 +36,4 @@ I bridge **engineering rigor, business KPIs, and production AI systems**. My bac
 
 ### 📫 Let's Connect
 - **LinkedIn:** [linkedin.com/in/leduardobeltrao](https://www.linkedin.com/in/leduardobeltrao/)
-- **Location:** Rio de Janeiro, Brazil (Open to Remote Global / Brazil & RJ roles)
+- **Location:** Rio de Janeiro, Brazil
