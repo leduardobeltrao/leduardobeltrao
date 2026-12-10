@@ -35,5 +35,6 @@ I bridge **engineering rigor, business KPIs, and production AI systems**. My bac
 ---
 
 ### 📫 Let's Connect
+- **Open to:** AI Engineering / Automation, Data & Analytics, and Chemical / Industrial Process Engineering roles
 - **LinkedIn:** [linkedin.com/in/leduardobeltrao](https://www.linkedin.com/in/leduardobeltrao/)
 - **Location:** Rio de Janeiro, Brazil
